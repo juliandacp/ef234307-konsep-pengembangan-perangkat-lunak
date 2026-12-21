@@ -2,7 +2,8 @@
 
 Aplikasi pesan sederhana berbasis terminal, dengan konsep seperti email. Pengguna dapat membuat akun, mengirim pesan ke pengguna lain, membaca pesan masuk, dan menghapus pesan. Semua data tersimpan di file CSV, tanpa internet dan tanpa aplikasi berat.
 
-## Anggota Kelompok 3: Para Pencari Kebenaran
+## Anggota Tim
+
 - Fakhrian Elanta (NRP: 5025251019)
 - Julianda Caesar Prakoso (NRP: 5025251028)
 
